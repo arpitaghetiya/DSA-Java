@@ -96,38 +96,6 @@
 - ✅ Isomorphic Strings
 - ✅ Rotate String
 - ✅ Valid Anagram
-- ⏳ Sort Characters by Frequency
-
-### Basic Recursion
-
-- ⏳ Recursion Theory
-- ⏳ Recursion Concepts with Parameters
-- ⏳ Sum of First N Numbers
-- ⏳ Factorial of a Given Number
-- ⏳ Sum of Array Elements II
-- ⏳ Reverse a String I
-- ⏳ Check if String is Palindrome or Not
-- ⏳ Check if a Number is Prime or Not
-- ⏳ Reverse an Array II
-- ⏳ Check if the Array is Sorted II
-- ⏳ Sum of Digits in a Given Number
-- ⏳ Fibonacci Number
-
----
-
-## Sorting
-
-### Sorting Techniques
-
-- ⏳ Selection Sort
-- ⏳ Bubble Sort
-- ⏳ Insertion Sort
-- ⏳ Merge Sort
-- ⏳ Recursive Bubble Sort
-- ⏳ Recursive Insertion Sort
-- ⏳ Quick Sort
-
----
 
 ## Arrays
 
@@ -140,3 +108,14 @@
 - ✅ Left Rotate an Array by One Place
 - ✅ Left Rotate an Array by D Places
 - ✅ Move Zeros to End
+
+## Other Problems
+
+- ✅ Happy Number
+- ✅ Left Rotate an Array
+- ✅ Minimum Platforms
+- ✅ Capacity To Ship Packages Within D Days
+- ✅ Reverse an Array
+- ✅ Reverse Array with K Elements
+- ✅ Subarray Sum Equals K
+- ✅ 3Sum
