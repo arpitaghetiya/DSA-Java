@@ -1,19 +1,23 @@
 class Solution {
     public int secondHighest(String s) {
-        String d=s.replaceAll("[^0-9]","");
-        int arr[]=new int[d.length()];
+        int largest=-1;
+        int secondLargest=-1;
 
-        for(int i=0; i<d.length(); i++){
-            arr[i]=d.charAt(i)-'0';
-        }
+        for(int i=0; i<s.length(); i++){
+            char ch=s.charAt(i);
 
-        Arrays.sort(arr);
-        for(int i=arr.length-1; i>0; i--){
-            if(arr[i]>arr[i-1]){
-                return arr[i-1];
+            if(Character.isDigit(ch)){
+                int digit=ch-'0';
+
+                if(digit>largest){
+                    secondLargest=largest;
+                    largest=digit;
+                }
+                else if(digit<largest && digit>secondLargest){
+                    secondLargest=digit;
+                }
             }
-
         }
-        return -1;
+        return secondLargest;
     }
 }
